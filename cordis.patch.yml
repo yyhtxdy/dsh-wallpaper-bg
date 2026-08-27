@@ -1,0 +1,8 @@
+# dsh-wallpaper-bg —— DSH bundle patch
+# 挂载声明：安装后由 DSH 启动时自动叠加进配置树。
+# 安装：dsh plugin --profile <name> add dsh-wallpaper-bg
+#   （或本地路径 / git 地址，见 README）
+
+- insert:
+    - id: dsh-wallpaper-bg
+      name: dsh-wallpaper-bg

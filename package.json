@@ -1,0 +1,32 @@
+{
+  "name": "dsh-wallpaper-bg",
+  "version": "1.0.0",
+  "description": "DSH 聊天页动态壁纸背景：接入 Wallpaper Engine 工坊视频壁纸，页面内一键切换，界面全透明+可读性遮罩",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wallpaper-engine",
+    "wallpaper",
+    "background"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": "./lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyhtxdy/dsh-wallpaper-bg.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
